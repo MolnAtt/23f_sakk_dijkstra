@@ -243,7 +243,7 @@ void utvonalas_matrix(vector<vector<string>> m, vector<vector<int>> utvonal) {
             }
             else if (benne_van(utvonal, i, j))
             {
-                kiir(".", Color::Green);
+                kiir("o", Color::Green);
             }
             else 
             {
@@ -281,7 +281,7 @@ int main()
     }*/
 
 
-    vector<vector<int>> utvonal = wazir_keres(m, 0, 0, 15, 11);
+    vector<vector<int>> utvonal = wazir_keres(m, 0, 0, 999, 25);
 
     cout << "\n\n";
 
